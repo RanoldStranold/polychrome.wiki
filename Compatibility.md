@@ -11,7 +11,7 @@ Not all compatible/incompatible mods are here, if you find one that isn't listed
 | [Iris](https://modrinth.com/mod/iris) | ❌ no color with shaders| ➖ |
 | [Voxy](https://modrinth.com/mod/voxy) | ✅ | ➖ |
 | [Voxygen](https://modrinth.com/mod/voxy-worldgen) | ✅ | ➖ |
-| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | ⚠️ | ⚠️ |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | ⚠️ (1.21.1 & 26.3 are partially supported) | ⚠️ |
 | [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights) | ✅ | ✅ |
 | [Just Like Rays](https://modrinth.com/mod/just-like-rays) | ✅ | ➖ |
 | [Torchlit](https://modrinth.com/mod/torchlit) | ✅ | ➖ |
