@@ -7,6 +7,7 @@ Not all compatible/incompatble mods are here, if you find one that isnt listed h
 | Vanilla | ✅ | ➖  |
 | Vulkan  | ✅ | ➖ |
 | [Nvidium](https://modrinth.com/mod/nvidium) | ⚠️ OpenGL only | ➖ |
+| [Polydium](https://modrinth.com/mod/polydium) | ✅ | ➖ |
 | [Iris](https://modrinth.com/mod/iris) | ❌ no color with shaders| ➖ |
 | [Voxy](https://modrinth.com/mod/voxy) | ✅ | ➖ |
 | [Voxygen](https://modrinth.com/mod/voxy-worldgen) | ✅ | ➖ |
