@@ -1,5 +1,5 @@
 ## Compatibility 
-Not all compatible/incompatble mods are here, if you find one that isnt listed here or doesnt work, post an issue on the github!
+Not all compatible/incompatible mods are here, if you find one that isn't listed here or doesn't work, post an issue on the github!
 
 | Mod | 26.3 (Fabric) | 1.21.1 (NeoForge) |
 |---|---|---|
